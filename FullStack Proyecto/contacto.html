@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Instituto Educativo</title>
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+      <h1 class="titulo"> Unidad Educativa Colegio Jesús de Nazaret <span>Pagina Oficial</span></h1>
+    </header>
+    
+    <div class="nav-bg">
+        <nav class="navegacion-principal contenedor">
+            <a class="nav-enlace" href="index.html">Inicio</a>
+            <a class="nav-enlace" href="nosotros.html">Nosotros</a>
+            <a class="nav-enlace" href="contacto.html">Contacto</a>
+        </nav>
+    </div>
+
+    <section class="hero">
+      <h2 class="hero-titulo">Tradición, valores y excelencia académica</h2>
+      <img class="hero-logo" src="img/LogoColegio.jpg" alt="Logo Colegio">
+      <p class="hero-texto">Santiago de Chile</p>
+    </section>
+   
+    <section class="seccion-contacto">
+        <h2 class="contacto-titulo">Contacto</h2>
+        <!-- Identificador general del formulario -->
+        <form class="formulario" id="formulario-contacto">
+            <fieldset class="formulario-fieldset"> 
+                <legend class="formulario-leyenda">Contáctanos llenando todos los campos</legend> 
+                
+                <div class="campo">
+                     <label class="campo-label">Nombre completo</label>
+                     <!-- id "nombre" -->
+                     <input class="campo-input" type="text" id="nombre" placeholder="Juanito Perez">
+                </div>
+                
+                <div class="campo">
+                    <label class="campo-label">Teléfono</label>
+                    <!-- id "telefono" -->
+                    <input class="campo-input" type="tel" id="telefono" placeholder="987456123">
+                </div>
+                
+                <div class="campo">
+                     <label class="campo-label">Email</label>
+                     <!-- id "email" -->
+                     <input class="campo-input" type="email" id="email" placeholder="JuanitoPerez@gmail.com">
+                </div>
+                
+                <div class="campo">
+                    <label class="campo-label">Mensaje</label>
+                     <!-- id "mensaje" -->
+                     <textarea class="campo-textarea" id="mensaje"></textarea>
+                </div>
+                
+                <div class="campo">
+                    <input class="boton-enviar" type="submit" value="Enviar">
+                </div>
+            </fieldset>
+        </form>
+    </section>
+
+    <footer class="pie-pagina">
+        <p class="pie-texto">Todos los derechos Reservados, Oscar Carrizo</p>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="js/app.js"></script>
+</body>
+</html>

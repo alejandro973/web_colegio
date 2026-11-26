@@ -1,0 +1,354 @@
+:root{ 
+    --verde: rgb(34, 139, 34);
+    --blanco: rgb(245, 245, 240);
+    --dorado: rgb(212, 175, 55);
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 16px; 
+    font-family: Arial, sans-serif;
+    background-color: var(--blanco);
+    margin: 0;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 3.8rem;
+    color: var(--verde);
+}
+
+.titulo span {
+    font-size: 2rem;
+    display: block;
+    color: black;
+}
+
+.contenedor {
+    margin: 0 auto;
+    width: 90%;
+    max-width: 120rem;
+}
+
+.nav-bg {
+    background-color: var(--verde);
+}
+
+/* === NAVEGACIÓN === */
+.navegacion-principal {
+    display: flex;
+    flex-direction: column; /* los ordena de manera vertical*/
+    align-items: center; 
+}
+
+.nav-enlace {
+    color: white;
+    text-decoration: none;
+    font-size: 2.2rem;
+    font-weight: bold;
+    padding: 1.5rem;
+}
+
+.nav-enlace:hover {
+    color: var(--dorado);
+}
+
+@media (min-width: 768px) {
+    .navegacion-principal {
+        flex-direction: row; /* los ordena de manera horizontal*/
+        justify-content: space-evenly; /* ordena los enlaces uno al lado del otro con el mismo espacio */
+    }
+}
+
+/* === HERO SECTION === */
+.hero {
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.hero-boton {
+    display: inline-block;
+    background-color: var(--verde);
+    color: white;
+    text-decoration: none;
+    padding: 1rem 3rem;
+    font-size: 2rem;
+    border-radius: 0.5rem;
+    margin-top: 1.5rem;
+}
+
+.hero-boton:hover {
+    background-color: var(--dorado);
+}
+
+.hero-logo{
+    width: 30rem;
+}
+
+/* === MAIN: OFERTA EDUCATIVA === */
+.oferta-educativa {
+    width: 90%;
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+.oferta-titulo {
+    text-align: center;
+    font-size: 3.5rem;
+    margin-bottom: 3rem;
+}
+
+.tarjeta-servicio {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.tarjeta-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+@media (min-width: 768px) {
+    .oferta-educativa {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+
+    .oferta-titulo {
+        grid-column: 1 / 4;
+    }
+    
+    .tarjeta-servicio {
+        margin-bottom: 0;
+    }
+}
+
+/* === FORMULARIO DE CONTACTO === */
+.seccion-contacto {
+    width: 90%;
+    max-width: 80rem;
+    margin: 5rem auto;
+}
+
+.contacto-titulo {
+    text-align: center;
+    font-size: 3.5rem;
+    margin-bottom: 3rem;
+}
+
+.formulario-fieldset {
+    border: 2px solid var(--verde);
+    padding: 3rem;
+    border-radius: 1rem;
+}
+
+.formulario-leyenda {
+    font-size: 2rem;
+    color: var(--verde);
+    font-weight: bold;
+    padding: 0 1rem;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+}
+
+.campo-label {
+    font-size: 1.8rem;
+    margin-bottom: 0.8rem;
+}
+
+.campo-input,
+.campo-textarea {
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 0.5rem;
+    font-size: 1.6rem;
+}
+
+.campo-textarea {
+    height: 10rem;
+    resize: none;
+}
+
+.boton-enviar {
+    background-color: var(--verde);
+    color: white;
+    border: none;
+    padding: 1.5rem;
+    font-size: 2rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    width: 100%;
+}
+
+.boton-enviar:hover {
+    background-color: var(--dorado);
+}
+
+/* === FOOTER === */
+.pie-pagina {
+    background-color: var(--verde);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.8rem;
+    margin-top: 5rem;
+}
+
+.titulo-instalaciones {
+    text-align: center;
+    font-size: 3.5rem;
+    margin-top: 5rem;
+    margin-bottom: 3rem;
+}
+
+.instalaciones-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem; /* Crea el espacio entre las imágenes */
+}
+
+.imagen-instalaciones {
+    width: 100%;
+    height: 25rem; /* Obliga a que todas las fotos tengan la misma altura */
+    object-fit: cover; /* Evita que la imagen se estire, recortando el sobrante automáticamente */
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Añade la misma sombra suave de tus tarjetas */
+}
+
+/* CSS Grid para pantallas de computadora y tablets */
+@media (min-width: 768px) {
+    .instalaciones-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, auto); 
+        gap: 2rem;
+    }
+}
+
+
+/* =========================================
+   PÁGINA DE NOSOTROS
+   ========================================= */
+
+.seccion-nosotros {
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+
+.nosotros-titulo {
+    text-align: center;
+    font-size: 3.5rem;
+    color: var(--verde);
+    margin-bottom: 3rem;
+}
+
+/* HISTORIA */
+.historia-contenido {
+    font-size: 1.8rem;
+    line-height: 1.8; 
+    text-align: justify;
+    margin-bottom: 5rem;
+}
+
+.historia-img {
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+    margin-top: 2rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* MISIÓN Y VISIÓN */
+.mision-vision {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    margin-bottom: 5rem;
+}
+
+.tarjeta-filosofia {
+    background-color: white;
+    padding: 3rem;
+    border-radius: 1rem;
+    border-top: 5px solid var(--dorado); 
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.tarjeta-filosofia h3 {
+    font-size: 2.5rem;
+    color: var(--verde);
+    margin-bottom: 1.5rem;
+}
+
+.tarjeta-filosofia p {
+    font-size: 1.6rem;
+    line-height: 1.6;
+}
+
+/* VALORES INSTITUCIONALES */
+.valores-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.valor-item {
+    background-color: var(--verde);
+    color: white;
+    padding: 2.5rem;
+    border-radius: 1rem;
+    text-align: center;
+}
+
+.valor-item h3 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    color: var(--dorado);
+}
+
+.valor-item p {
+    font-size: 1.6rem;
+    line-height: 1.5;
+}
+
+/* MEDIA QUERIES PÁGINA DE NOSOTROS */
+@media (min-width: 768px) {
+    .historia-contenido {
+        display: grid;
+        grid-template-columns: 1fr 1fr; 
+        gap: 4rem;
+        align-items: center; 
+    }
+    
+    .historia-img {
+        margin-top: 0;
+    }
+
+    .mision-vision {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); 
+    }
+
+    /* Alineación de 3 columnas para los valores en pantallas grandes */
+    .valores-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3rem;
+    }
+}
