@@ -7,6 +7,7 @@ import Inicio from './paginas/Inicio';
 import Nosotros from './paginas/Nosotros';
 import Contacto from './paginas/Contacto';
 import ListadoContactos from './paginas/ListadoContactos';
+import Login from './paginas/Login';
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
         <Route path="/nosotros" element={<Nosotros />} />
         <Route path="/contacto" element={<Contacto />} />
         <Route path="/ListarContactos" element={<ListadoContactos />} />
+        <Route path="/login" element={<Login />} />
       </Routes>
 
       <Footer />
