@@ -2,7 +2,7 @@ import Tarjeta from '../moleculas/Tarjeta';
 
 function OfertaEducativa() {
   return (
-    <main className="oferta-educativa">
+    <section className="oferta-educativa">
       <h2 className="oferta-titulo">Oferta Educativa</h2>
       
       <Tarjeta 
@@ -22,7 +22,7 @@ function OfertaEducativa() {
         imagen="/img/Deportes.jpg" 
         texto="Creemos firmemente en el desarrollo integral de los talentos. Por ello, complementamos la jornada escolar con una diversa oferta de actividades extracurriculares. A través de disciplinas deportivas, expresiones artísticas y proyectos de innovación, brindamos espacios para que cada estudiante pueda descubrir, explorar y potenciar sus verdaderas pasiones."
       />
-    </main>
+    </section>
   );
 }
 

@@ -2,7 +2,9 @@ import SeccionNosotros from "../componentes/organismos/SeccionNosotros";
 
 function Nosotros() {
   return (
-    <SeccionNosotros />
+    <main className="nosotros-main">
+      <SeccionNosotros />
+    </main>
   );
 }
 

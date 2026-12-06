@@ -1,6 +1,6 @@
 function SeccionNosotros() {
   return (
-    <main className="contenedor seccion-nosotros">
+    <div className="contenedor seccion-nosotros">
       <section className="historia">
         <h2 className="nosotros-titulo">Nuestra Historia</h2>
         <div className="historia-contenido">
@@ -12,39 +12,39 @@ function SeccionNosotros() {
       </section>
 
       <section className="mision-vision">
-        <div className="tarjeta-filosofia">
+        <article className="tarjeta-filosofia">
           <h3>Nuestra Misión</h3>
           <p>
             Nuestra misión es formar integralmente a niños y jóvenes a través de una educación de calidad, cimentada en los valores cristianos del amor, la solidaridad y el respeto. Nos comprometemos a brindar un ambiente seguro e inclusivo, donde cada estudiante pueda desarrollar al máximo sus habilidades cognitivas, emocionales y sociales, preparándolos para ser ciudadanos críticos, responsables y comprometidos con el bienestar de la sociedad.
           </p>
-        </div>
+        </article>
 
-        <div className="tarjeta-filosofia">
+        <article className="tarjeta-filosofia">
           <h3>Nuestra Visión</h3>
           <p>
             Aspiramos a ser reconocidos como una institución educativa de referencia en la región, destacando por nuestra innovación pedagógica, la excelencia de nuestro equipo docente y la sólida formación ética de nuestros egresados. Queremos ser una comunidad escolar dinámica que inspire a sus estudiantes a ser líderes transformadores y constructores de un mundo más justo y humano.
           </p>
-        </div>
+        </article>
       </section>
 
       <section className="valores-institucionales">
         <h2 className="nosotros-titulo">Nuestros Valores</h2>
         <div className="valores-grid">
-          <div className="valor-item">
+          <article className="valor-item">
             <h3>Fe y Ética</h3>
             <p>Fomentamos el crecimiento espiritual, la honestidad y el respeto como bases de la convivencia diaria.</p>
-          </div>
-          <div className="valor-item">
+          </article>
+          <article className="valor-item">
             <h3>Excelencia</h3>
             <p>Promovemos el pensamiento crítico, la innovación y el esfuerzo constante para alcanzar el máximo potencial.</p>
-          </div>
-          <div className="valor-item">
+          </article>
+          <article className="valor-item">
             <h3>Solidaridad</h3>
             <p>Inculcamos el servicio al prójimo y la empatía para formar ciudadanos que aporten positivamente a la sociedad.</p>
-          </div>
+          </article>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
 

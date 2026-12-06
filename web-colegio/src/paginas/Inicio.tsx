@@ -4,11 +4,11 @@ import Instalaciones from '../componentes/organismos/Instalaciones';
 
 function Inicio() {
   return (
-    <>
+    <main>
       <Hero />
       <OfertaEducativa />
       <Instalaciones />
-    </>
+    </main>
   );
 }
 
